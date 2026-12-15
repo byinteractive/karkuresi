@@ -16,7 +16,7 @@ Bu depo, oyunun gizlilik politikası ve hesap silme sayfalarını yayınlar.
 
 ## Kısaca
 
-- Oyun ücretsizdir. Reklam, satın alma ve takip aracı yoktur.
+- Oyun ücretsizdir.
 - Hesap açmadan ve internetsiz oynanır.
 - Google hesabıyla giriş isteğe bağlıdır. Açarsan yıldızların, oyuncu adın ve simgen yalnızca kendi Google Drive'ındaki gizli oyun klasöründe saklanır. Geliştiricinin sunucusu yoktur, bu bilgileri göremez.
 - Hesabını istediğin an oyunun içinden silebilirsin: profil > "Hesabı sil".
@@ -47,7 +47,7 @@ This repository hosts the game's privacy policy and account deletion pages.
 
 ## In short
 
-- The game is free. It has no ads, no purchases and no tracking tools.
+- The game is free.
 - You can play without an account and without internet.
 - Signing in with Google is optional. If you do, your stars, player name and icon are stored only in a hidden game folder in your own Google Drive. The developer runs no server and cannot see this information.
 - You can delete your account from inside the game at any time: profile > "Delete account".
